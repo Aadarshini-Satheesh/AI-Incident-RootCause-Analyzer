@@ -1,0 +1,5 @@
+ERROR: Database connection timeout
+WARNING: CPU usage exceeded 90%
+ERROR: API response failed with status 500
+INFO: Restarting service
+CRITICAL: Memory leak detected
